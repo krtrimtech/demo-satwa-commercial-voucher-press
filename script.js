@@ -7,7 +7,7 @@
 // ============================================
 // 1. THREE.JS - 3D INTERACTIVE BACKGROUND
 // ============================================
-(function initHeroScene() {"
+(function initHeroScene() {
   const canvas = document.getElementById('heroCanvas');
   if (!canvas) return;
 
@@ -72,9 +72,9 @@
 
     const paperGroup = new THREE.Group();
     const papers = [];
-    const colors = [0x22d3ee, 0xec4899, 0xeab308];
+    const customColors = [0x22d3ee, 0xec4899, 0xeab308];
     for (let i = 0; i < 15; i++) {
-      const paper = createPaperBlock(colors[i % colors.length]);
+      const paper = createPaperBlock(customColors[i % customColors.length]);
       paper.position.set((Math.random() - 0.5) * 22, (Math.random() - 0.5) * 15, (Math.random() - 0.5) * 15 - 5);
       paper.rotation.set(Math.random() * Math.PI, Math.random() * Math.PI, 0);
       paperGroup.add(paper);
